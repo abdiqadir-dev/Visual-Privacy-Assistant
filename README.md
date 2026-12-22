@@ -4,7 +4,7 @@
 A web-based sandbox simulation utilizing real-time computer vision to detect shoulder surfing and dynamically obscure sensitive UI elements.
 
 ## Repository Structure
-* `/src` - Contains the web application source code and face-api.js logic.
+* `/src` - Contains the web application source code and MediaPipe Face Landmarker logic.
 * `/docs` - Contains academic documentation, literature review, and the Project Definition.
 
 ## Prerequisites
