@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Test data: never commit participant logs
+*.csv
+
+# Copied from node_modules by scripts/copy-wasm.js
+public/wasm
